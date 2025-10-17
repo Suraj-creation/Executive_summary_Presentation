@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahindra & Mahindra - Executive Summary Presentation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Coda&family=Hedvig+Letters+Sans&family=Jersey+15&family=Jersey+20+Charted&family=Liter&family=Luckiest+Guy&family=Oranienbaum&family=Press+Start+2P&family=Quattrocento+Sans&family=Sorts+Mill+Goudy&family=Unna&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.0/dist/echarts.min.js"></script>
+    <script src="https://cdn.jsdmirror.com/npm/mathjax@3.2.2/es5/tex-svg.min.js"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+            margin: 0;
+            padding: 20px;
+        }
+        .slide {
+            width: 1024px;
+            height: 576px;
+            margin: 20px auto;
+            background: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden;
+            position: relative;
+        }
+        .slide-content {
+            padding: 30px;
+            height: 100%;
+            box-sizing: border-box;
+        }
+        .title-slide {
+            background: linear-gradient(135deg, #1B4332 0%, #2d5a27 100%);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .title-slide::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="rgba(255,255,255,0.05)"/><circle cx="75" cy="75" r="1" fill="rgba(255,255,255,0.05)"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+            opacity: 0.3;
+        }
+        .title-content {
+            position: relative;
+            z-index: 1;
+        }
+        h1 { font-family: 'Sorts Mill Goudy', serif; }
+        h2, h3, p { font-family: 'Oranienbaum', serif; }
+        .recommendation-slide {
+            background: linear-gradient(135deg, #1B4332 0%, #2d5a27 100%);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .metric-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Slide 1: Cover -->
+    <div class="slide title-slide">
+        <div class="title-content">
+            <h1 style="font-size: 5rem; font-weight: bold; margin-bottom: 20px;">Mahindra & Mahindra</h1>
+            <p style="font-size: 1.5rem; opacity: 0.9; margin-bottom: 30px;">Executive Summary & Investment Recommendation</p>
+            <div style="display: flex; align-items: center; justify-content: center; gap: 20px;">
+                <i class="fas fa-chart-line" style="font-size: 3rem; color: #D4AF37;"></i>
+                <div style="text-align: left;">
+                    <div style="font-size: 1.8rem; font-weight: bold;">STRONG BUY</div>
+                    <div style="font-size: 1.2rem; opacity: 0.8;">Target: ₹2,164 | 73% Upside</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 2: Table of Contents -->
+    <div class="slide">
+        <div class="slide-content flex items-center">
+            <div style="width: 35%;">
+                <h1 style="font-size: 4rem; color: #1B4332; font-weight: bold; margin-bottom: 10px;">Overview</h1>
+                <p style="font-size: 1.3rem; color: #666;">Investment Analysis Framework</p>
+            </div>
+            <div style="width: 65%; padding-left: 40px;">
+                <div style="display: flex; flex-direction: column; gap: 25px;">
+                    <div style="display: flex; align-items: center; gap: 20px;">
+                        <div style="width: 50px; height: 50px; background: #1B4332; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; font-weight: bold;">1</div>
+                        <span style="font-size: 1.4rem; color: #333;">Investment Thesis & Valuation</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 20px;">
+                        <div style="width: 50px; height: 50px; background: #1B4332; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; font-weight: bold;">2</div>
+                        <span style="font-size: 1.4rem; color: #333;">Business Model & Market Position</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 20px;">
+                        <div style="width: 50px; height: 50px; background: #1B4332; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; font-weight: bold;">3</div>
+                        <span style="font-size: 1.4rem; color: #333;">Financial Performance & Projections</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 20px;">
+                        <div style="width: 50px; height: 50px; background: #D4AF37; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #1B4332; font-size: 1.5rem; font-weight: bold;">4</div>
+                        <span style="font-size: 1.4rem; color: #333;">Investment Recommendation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 3: Investment Thesis & Valuation -->
+    <div class="slide">
+        <div class="slide-content flex flex-col h-full">
+            <h1 style="font-size: 2.5rem; color: #1B4332; font-weight: bold; margin-bottom: 20px;">Investment Thesis & Valuation</h1>
+            <div style="flex: 1; display: grid; grid-template-columns: 3fr 2fr; gap: 30px; align-items: center;">
+                <div style="display: flex; flex-direction: column; justify-content: space-between; height: 100%;">
+                    <div style="font-size: 1.1rem; line-height: 1.6;">
+                        <p style="margin-bottom: 15px;">Mahindra & Mahindra presents a <span style="background: rgba(212,175,55,0.2); color: #1B4332; padding: 2px 6px; border-radius: 4px;">compelling investment opportunity with 73% upside potential</span>. Our DCF analysis yields a fair value of ₹2,164 per share vs current market price of ₹1,250.</p>
+                        <p style="margin-bottom: 15px;">The company dominates India's SUV segment (18-20% share) and tractor market (40-42% share), with strong growth drivers including <span style="background: rgba(212,175,55,0.2); color: #1B4332; padding: 2px 6px; border-radius: 4px;">EV transition, export expansion, and premiumization strategy</span>.</p>
+                        <p>Revenue CAGR of 20.5% projected through FY2030, with EBITDA margins expanding from 17.3% to 18.5%. WACC of 16.19% reflects conservative cost of capital assumptions.</p>
+                    </div>
+                    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-top: 20px;">
+                        <div style="text-align: center; padding: 10px;">
+                            <div style="font-size: 2rem; font-weight: bold; color: #1B4332;">₹2,164</div>
+                            <div style="font-size: 0.9rem; color: #666;">Fair Value</div>
+                        </div>
+                        <div style="text-align: center; padding: 10px;">
+                            <div style="font-size: 2rem; font-weight: bold; color: #1B4332;">₹1,250</div>
+                            <div style="font-size: 0.9rem; color: #666;">Current Price</div>
+                        </div>
+                        <div style="text-align: center; padding: 10px;">
+                            <div style="font-size: 2rem; font-weight: bold; color: #D4AF37;">+73%</div>
+                            <div style="font-size: 0.9rem; color: #666;">Upside</div>
+                        </div>
+                    </div>
+                </div>
+                <div style="display: flex; align-items: center; justify-content: center;">
+                    <div id="valuation-chart" style="width: 300px; height: 300px;"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 4: Business Model & Market Position -->
+    <div class="slide">
+        <div class="slide-content flex flex-col h-full">
+            <h1 style="font-size: 2.5rem; color: #1B4332; font-weight: bold; margin-bottom: 25px;">Business Model & Market Position</h1>
+            <div style="flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 40px;">
+                <div style="display: flex; flex-direction: column; justify-content: space-around;">
+                    <div style="display: flex; align-items: flex-start; gap: 15px;">
+                        <i class="fas fa-car" style="font-size: 2rem; color: #D4AF37; margin-top: 5px;"></i>
+                        <div>
+                            <h3 style="font-size: 1.3rem; font-weight: 600; color: #1B4332; margin-bottom: 5px;">Automotive Division</h3>
+                            <p style="color: #666; font-size: 1rem;">65-70% revenue from SUVs like Scorpio, XUV700, and Thar.</p>
+                        </div>
+                    </div>
+                    <div style="display: flex; align-items: flex-start; gap: 15px;">
+                        <i class="fas fa-tractor" style="font-size: 2rem; color: #D4AF37; margin-top: 5px;"></i>
+                        <div>
+                            <h3 style="font-size: 1.3rem; font-weight: 600; color: #1B4332; margin-bottom: 5px;">Farm Equipment</h3>
+                            <p style="color: #666; font-size: 1rem;">20-25% revenue as India's largest tractor manufacturer.</p>
+                        </div>
+                    </div>
+                     <div style="display: flex; align-items: flex-start; gap: 15px;">
+                        <i class="fas fa-rupee-sign" style="font-size: 2rem; color: #D4AF37; margin-top: 5px;"></i>
+                        <div>
+                            <h3 style="font-size: 1.3rem; font-weight: 600; color: #1B4332; margin-bottom: 5px;">Financial Services</h3>
+                            <p style="color: #666; font-size: 1rem;">8-10% revenue from vehicle financing and SME loans.</p>
+                        </div>
+                    </div>
+                </div>
+                <div style="display: flex; flex-direction: column; justify-content: center; gap: 25px;">
+                    <p style="font-size: 1.1rem; line-height: 1.6;">Mahindra operates a <span style="background: rgba(212,175,55,0.2); color: #1B4332; padding: 2px 6px; border-radius: 4px;">diversified automotive ecosystem</span> with strong brand equity and an extensive distribution network. Key competitive advantages include market leadership, EV capabilities, and export growth potential.</p>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                        <div style="text-align: center; padding: 15px; background: #f8f9fa; border-radius: 10px;">
+                            <div style="font-size: 2rem; font-weight: bold; color: #D4AF37;">18-20%</div>
+                            <div style="font-size: 0.9rem; color: #666;">SUV Market Share</div>
+                        </div>
+                        <div style="text-align: center; padding: 15px; background: #f8f9fa; border-radius: 10px;">
+                            <div style="font-size: 2rem; font-weight: bold; color: #D4AF37;">40-42%</div>
+                            <div style="font-size: 0.9rem; color: #666;">Tractor Market Share</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 5: Financial Performance & Projections -->
+    <div class="slide">
+        <div class="slide-content flex flex-col h-full">
+            <h1 style="font-size: 2.5rem; color: #1B4332; font-weight: bold; margin-bottom: 20px;">Financial Performance & Projections</h1>
+            <div style="flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 30px;">
+                <div style="display: flex; flex-direction: column; justify-content: center; gap: 20px;">
+                    <p style="font-size: 1.1rem; line-height: 1.6;">Historical revenue grew from ₹47,014 Cr (FY2016) to ₹115,196 Cr (FY2025), a <span style="background: rgba(212,175,55,0.2); color: #1B4332; padding: 2px 6px; border-radius: 4px;">20.5% CAGR</span>. Future projections show revenue reaching ₹292,274 Cr by FY2030.</p>
+                    <div style="display: flex; flex-direction: column; gap: 10px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid #e9ecef;"><span style="color: #666;">Current EBITDA Margin</span><span style="font-weight: 600; font-size: 1.1rem;">17.3%</span></div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid #e9ecef;"><span style="color: #666;">Target EBITDA Margin</span><span style="font-weight: 600; font-size: 1.1rem; color: #D4AF37;">18.5%</span></div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid #e9ecef;"><span style="color: #666;">CapEx as % of Revenue</span><span style="font-weight: 600; font-size: 1.1rem;">5.0%</span></div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; padding: 8px 0;"><span style="color: #666;">WACC</span><span style="font-weight: 600; font-size: 1.1rem;">16.19%</span></div>
+                    </div>
+                </div>
+                <div style="display: flex; align-items: center; justify-content: center;">
+                    <div id="revenue-chart" style="width: 100%; height: 350px;"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 6: Investment Recommendation -->
+    <div class="slide recommendation-slide">
+        <div class="slide-content flex flex-col justify-center items-center text-center h-full">
+            <h1 style="font-size: 3.5rem; font-weight: bold; margin-bottom: 30px;">Investment Recommendation</h1>
+            <div style="margin: 20px 0 40px 0;">
+                <div style="display: inline-block; background: #D4AF37; color: #1B4332; padding: 15px 40px; border-radius: 50px;">
+                    <div style="font-size: 2.5rem; font-weight: bold;">STRONG BUY</div>
+                </div>
+            </div>
+            <div style="font-size: 1.5rem; line-height: 1.8;">
+                <p>Target Price: <span style="color: #D4AF37; font-weight: bold;">₹2,164</span> per share</p>
+                <p>Current Price: <span style="font-weight: bold;">₹1,250</span> per share</p>
+                <p>Upside Potential: <span style="color: #D4AF37; font-weight: bold;">73%</span></p>
+                <p style="font-size: 1.2rem; opacity: 0.8; margin-top: 15px;">Investment Horizon: 3-5 years | Risk Rating: Moderate</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Valuation Chart
+        var valuationData = [{
+            values: [2207, 2120],
+            labels: ['FCFF Value', 'FCFE Value'],
+            type: 'pie',
+            hole: 0.5,
+            marker: { colors: ['#1B4332', '#D4AF37'] },
+            textinfo: 'label+percent',
+            textposition: 'outside',
+            hoverinfo: 'label+value'
+        }];
+        
+        var valuationLayout = {
+            title: { text: 'Valuation Methodology<br><span style="font-size:16px;">Average Fair Value: ₹2,164</span>', x: 0.5, y: 0.95, font: { size: 18, color: '#1B4332', family: 'Oranienbaum, serif' } },
+            showlegend: false,
+            margin: { t: 80, b: 20, l: 20, r: 20 },
+            width: 300,
+            height: 300,
+            paper_bgcolor: 'rgba(0,0,0,0)',
+            plot_bgcolor: 'rgba(0,0,0,0)'
+        };
+        
+        Plotly.newPlot('valuation-chart', valuationData, valuationLayout, {displayModeBar: false});
+        
+        // Revenue Chart
+        var revenueData = [{
+            x: ['FY16', 'FY17', 'FY18', 'FY19', 'FY20', 'FY21', 'FY22', 'FY23', 'FY24', 'FY25A', 'FY26E', 'FY27E', 'FY28E', 'FY29E', 'FY30E'],
+            y: [47014, 49209, 53369, 45311, 44222, 57365, 84159, 98206, 115196, 115196, 138674, 166984, 201118, 242546, 292274],
+            type: 'scatter',
+            mode: 'lines+markers',
+            name: 'Revenue',
+            line: { color: '#1B4332', width: 3 },
+            marker: { color: '#D4AF37', size: 6 }
+        }];
+        
+        var revenueLayout = {
+            title: { text: 'Revenue Growth Trajectory', font: { size: 18, color: '#1B4332', family: 'Oranienbaum, serif' } },
+            xaxis: { title: 'Financial Year', gridcolor: '#e9ecef' },
+            yaxis: { title: 'Revenue (₹ Cr)', gridcolor: '#e9ecef' },
+            showlegend: false,
+            margin: { t: 50, b: 50, l: 60, r: 20 },
+            paper_bgcolor: 'rgba(0,0,0,0)',
+            plot_bgcolor: 'rgba(0,0,0,0)',
+            font: { family: 'Oranienbaum, serif' }
+        };
+        
+        Plotly.newPlot('revenue-chart', revenueData, revenueLayout, {displayModeBar: false});
+    </script>
+
+</body>
+</html>
