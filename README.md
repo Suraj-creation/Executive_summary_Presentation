@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/project-mark.svg" alt="Mahindra &amp; Mahindra Valuation Presentation project mark" width="112">
+  <img src="docs/readme/project-art.webp" alt="Discounted cash-flow blocks converging on an executive summary" width="220">
 </p>
 
 <h1 align="center">Mahindra &amp; Mahindra Valuation Presentation</h1>
